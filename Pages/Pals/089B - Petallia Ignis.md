@@ -1,0 +1,3 @@
+# #089B Petallia Ignis
+
+Petallia Ignis is a radiant Grass- and Fire-type variant of Petallia whose layered petals blaze in brilliant hues of scarlet, marigold, and glowing ember-gold. Thriving in sun-drenched volcanic meadows, it radiates a warm floral aroma that revitalizes allies while warding off choking vines. Its Passion of the Flower Spirit Partner Skill restores a huge portion of the player's health while granting the party reduced Grass damage taken and immunity to Ivy-Covered. Back at base, it trades planting for high-level Kindling while keeping elite Medicine Production, Handiwork, Gathering, and Transporting.

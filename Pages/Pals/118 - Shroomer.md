@@ -1,0 +1,3 @@
+# #118 Shroomer
+
+Shroomer is a whimsical Grass-type fungal Pal crowned with a broad, spotted mushroom cap that releases calming, aromatic spores across damp woodland floors. Moving on stubby roots with a gentle sway, it thrives in shaded forests where its drifting spore clouds soothe agitated creatures and nurture nearby undergrowth. When cornered, however, it can rapidly switch from tranquil aromatics to disorienting bursts of toxic mist. Its Swaying Spore Partner Skill allows trainers to ride it while steadily slowing the Sanity drain of all Pals working at base, where it also excels at Planting, Gathering, and Lumbering.

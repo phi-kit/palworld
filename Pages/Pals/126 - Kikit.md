@@ -1,0 +1,3 @@
+# #126 Kikit
+
+Kikit is a compact, spiny Ground-type armadillo-like Pal armored in layered earthen plates that curl into a seamless, rolling sphere at the first hint of danger. It scurries across arid hills and rocky slopes, tucking itself into a high-speed boulder to bowl straight through brush and startled foes alike. Its tough shell is remarkably rich in volatile minerals, making it a surprisingly explosive adversary when cornered. Its Rolling Shell Partner Skill boosts the player's carrying capacity for Crude Oil and lets it curl into devastating rolling strikes, while at base it helps out with Mining.

@@ -1,0 +1,3 @@
+# #105B Moldron Cryst
+
+Moldron Cryst is a glacial Ice and Ground-type subspecies of Moldron whose rocky hide is laced with glowing veins of supercooled crystalline frost instead of molten lava. Adapted to the most unforgiving polar peaks, it channels subzero energy through its dense mineral armor to freeze the ground beneath every thunderous footstep. Its sheer mass and biting aura make it a formidable apex presence wherever permafrost meets jagged stone. Through its Ice Overload Partner Skill, it serves as a stalwart mount that dramatically amplifies Ice damage dealt by the player and Pals against elemental weak points, while excelling at heavy-duty Mining and Cooling at base.

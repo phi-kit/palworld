@@ -1,0 +1,3 @@
+# #102 Mossanda
+
+Mossanda is a colossal Grass-type panda-like Pal with lush leafy fur, oversized padded paws, and a deceptively cheerful expression that belies its tremendous physical might. Despite its bulky frame, it can leap with surprising buoyancy and unleash devastating blows capable of shattering timber and stone alike. In the wild, it lounges peacefully in dense forests until provoked, at which point it turns into an unstoppable woodland juggernaut. Through its Grenadier Panda Partner Skill, riders can mount it and fire rapid barrages from its twin grenade launchers, while at base it serves as a versatile powerhouse for Planting, Handiwork, Lumbering, and Transporting.

@@ -1,0 +1,3 @@
+# #130B Starryon Primo
+
+Starryon Primo is a radiant Neutral-type variant of Starryon clad in gleaming ivory-and-gold celestial markings that shimmer like starlight reflected on morning dew. Thriving in elevated sanctuaries near the World Tree, it bounds across sunlit cliffs and twilight valleys with effortless, weightless grace. Its refined aura and commanding presence set it apart as a mythic steed among trainers seeking speed and prestige. Its Night Dancer Partner Skill lets riders vault across terrain with enhanced jump power and surging nocturnal velocity, making it an elite traversal companion.

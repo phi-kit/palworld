@@ -1,0 +1,3 @@
+# #041 Azurobe
+
+Azurobe is a sinuous, majestic Water and Dragon dual-element serpent Pal with an alabaster body, flowing ribbon-like fins, and iridescent sapphire scales that shimmer like sunlit waves. Its pristine white sheen turns black if soiled, making it fiercely territorial over clean rivers and lakes where it glides with aristocratic poise. At a base, Azurobe is an elite Watering specialist capable of irrigating massive farms and powering water mills effortlessly. Its Partner Skill, Water Dance, lets the player ride it smoothly across water while imbuing the player's attacks with Water damage.

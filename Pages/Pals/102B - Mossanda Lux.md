@@ -1,0 +1,3 @@
+# #102B Mossanda Lux
+
+Mossanda Lux is a dazzling Electric-type subspecies of Mossanda distinguished by its bright golden-yellow coat, crackling crest, and lightning-charged musculature. The surging electrical currents coursing through its massive limbs grant it startlingly swift reflexes that belie its towering bulk. It inhabits arid canyons and storm-swept plateaus where static discharges regularly dance across its shaggy shoulders. Mounted trainers can unleash thunderous explosions via its Grenadier Panda Partner Skill, and back at base it acts as an elite generator of Electricity alongside heavy-duty Handiwork, Lumbering, and Transporting.

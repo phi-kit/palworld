@@ -1,0 +1,3 @@
+# #123 Dazemu
+
+Dazemu is a swift Ground-type flightless avian Pal with sleek sand-colored plumage, muscular running legs, and a windswept crest built for blistering sprints across desert flats. It thrives on open dunes and sun-baked plains, darting around obstacles with sharp turns that leave pursuing predators choking in clouds of dust. Curious yet skittish, it relies on sheer velocity rather than brute force to survive in harsh badlands. Its Sandrunner Partner Skill turns it into an extraordinarily fast land mount whose speed surges even further across sandy terrain, while at base it lends nimble assistance with Gathering.

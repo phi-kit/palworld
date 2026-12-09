@@ -1,0 +1,3 @@
+# #115 Majex
+
+Majex is a theatrical Dark and Fire-type Pal adorned with voluminous, cascading hair and a massive, flame-kissed tail that lend it the silhouette of a dramatic sorcerer. Though observers often mistake its wide-legged stance for a heroic battle pose, it is actually bracing itself against the sheer weight of its own extravagant mane and tail to keep from toppling over. Beneath that endearing quirk lies a master of dark pyromancy that delights in engulfing foes in cursed blazes. Its Phantasmal Arcana Partner Skill causes enemies afflicted with Burn to erupt in swirling flames whenever the player strikes them, scorching any nearby foes on contact.

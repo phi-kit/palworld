@@ -1,0 +1,3 @@
+# #147 Prunelia
+
+Prunelia is an elegant Grass and Dark-type botanical Pal draped in a layered, umbrella-like gown of twilight petals and velvety leaves that sway with poised grace. Preferring shaded groves and moonlit gardens, it tends delicate herbs with meticulous care while keeping pests at bay with drifting dark pollen. Its calm, almost matronly presence brings order and serenity to even the busiest agricultural settlement. Its Harvest Blessing Partner Skill increases crop yields across the entire base whenever it is stationed there, complementing its strong Planting, Medicine Production, Handiwork, Gathering, and Transporting.

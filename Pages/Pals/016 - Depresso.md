@@ -1,0 +1,3 @@
+# #016 Depresso
+
+Depresso is a small, indigo-furred Dark-type feline Pal with heavy-lidded eyes, a perpetual scowl, and a slouched posture that radiates pure existential exhaustion. Despite its grumpy demeanor and tendency to grumble while dragging itself between chores, it secretly possesses a gentle streak and has been observed sharing food with lost Vixy. Because it is a Dark-type Pal, it works through the night on Handiwork, Mining, Transporting, and Farming without needing sleep. Its Partner Skill, Caffeine Inoculation, lets it chug an energy drink to temporarily surge forward with frantic movement speed.

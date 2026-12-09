@@ -1,0 +1,3 @@
+# #017 Pengullet
+
+Pengullet is a cheerful Water and Ice dual-element penguin Pal with sleek sky-blue feathers, a round white belly, and short stubby wings that have completely lost the power of flight. Though it waddles adorably along chilly coastlines and beaches, it harbors a stubborn dream of soaring through the sky once again. Around a base, Pengullet is a dependable multi-tasker capable of Watering, Handiwork, Cooling, and Transporting. Its infamous Partner Skill, Pengullet Cannon, loads the eager bird into a rocket launcher and fires it straight at enemies, where it explodes on impact and knocks itself out.

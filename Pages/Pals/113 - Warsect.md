@@ -1,0 +1,3 @@
+# #113 Warsect
+
+Warsect is an armored Ground and Grass-type rhinoceros beetle Pal encased in nigh-impenetrable emerald-and-bronze chitin that glints like burnished steel. Its colossal horn and heavy forelimbs allow it to toss rival predators effortlessly, while the dense shell covering its back shrugs off punishing blows. Solitary and stoic, it patrols ancient forests and mineral-rich groves in search of sweet sap and worthy challengers. Its Hard Armor Partner Skill boosts the player's Defense and imbues their attacks with Fire damage while fighting together, and at base it excels at Planting, Handiwork, Lumbering, and Transporting.

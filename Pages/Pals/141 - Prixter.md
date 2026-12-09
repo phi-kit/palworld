@@ -1,0 +1,3 @@
+# #141 Prixter
+
+Prixter is a venomous Dark and Ground-type scorpion Pal armored in jagged obsidian-violet chitin with oversized crushing pincers and a segmented, glowing stinger. Skittering swiftly across shadowed deserts and cavern floors, it ambushes prey from beneath loose sand before injecting paralyzing dark toxins. Its relentless aggression and sharp senses make it a dangerous hunter in subterranean dungeons. Its Scorpion Radar Partner Skill detects the direction of the nearest dungeon exit on activation, and at base it contributes capably to Lumbering, Gathering, and Medicine Production.

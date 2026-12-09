@@ -1,0 +1,3 @@
+# #142B Tetroise Primo
+
+Tetroise Primo is a majestic Neutral-type variant of Tetroise whose ancient shell bears gleaming ivory-and-gold masonry relics forged near the roots of the World Tree. Moving with solemn, unhurried dignity across sunlit plateaus, it radiates a stabilizing aura that reinforces metal, stone, and woven gear alike. Its serene fortitude makes it an enduring symbol of preservation among veteran explorers. Its Stone-Chaser Archelon Partner Skill lets trainers ride it while dramatically reducing durability loss on all equipped weapons and armor while in the party, making it invaluable for protracted expeditions.

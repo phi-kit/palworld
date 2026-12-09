@@ -1,0 +1,3 @@
+# #018 Penking
+
+Penking is a regal, oversized Water and Ice dual-element penguin Pal adorned with a golden crest resembling a royal crown and a grand, cape-like plume of cobalt feathers. Despite its imposing bearing and commanding strut, it is surprisingly unrelated to Pengullet and leads flocks primarily through sheer bravado and booming cries. It is one of the most sought-after mid-game base workers, excelling simultaneously at Watering, Handiwork, Mining, Cooling, and Transporting. Its Partner Skill, Brave Sailor, rewards combat alongside it by increasing the items dropped by defeated Fire-type Pals.

@@ -1,0 +1,3 @@
+# #101 Reindrix
+
+Reindrix is a regal Ice-type cervine Pal whose sleek azure coat and translucent, crystalline antlers gleam like sculpted glaciers across frozen tundras. Its magnificent horns radiate an intense chill that hardens the surrounding snow, and it is known to shed and regrow antlers so pure they are prized by artisans. Agile and sure-footed on icy terrain, it roams alpine ridges in cautious herds that scatter at the slightest sign of predators. Riders value its Cool Body Partner Skill for keeping them comfortable in blistering heat while mounted, and at base it excels at Lumbering and Cooling.

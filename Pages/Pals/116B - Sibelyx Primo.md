@@ -1,0 +1,3 @@
+# #116B Sibelyx Primo
+
+Sibelyx Primo is a luminous Neutral-type variant of Sibelyx clothed in pearlescent, sunlit-ivory robes that shimmer with primordial grace around high-altitude sanctuaries like the World Tree. Shedding its glacial chill for pure arcane poise, it drifts serenely through golden mists while commanding the loyalty of nearby Neutral Pals. Its silky, radiant fibers are prized even more highly than those of its wintry counterpart for their unmatched sheen and durability. Its Partner Skill strengthens Neutral Pals in the party while continuing to yield luxurious High Quality Cloth at the Ranch alongside skilled base Crafting and Medicine Production.

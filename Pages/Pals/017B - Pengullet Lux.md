@@ -1,0 +1,3 @@
+# #017B Pengullet Lux
+
+Pengullet Lux is an electrified Water and Electric dual-element variant of Pengullet featuring vibrant yellow-and-azure plumage that crackles with static charge. Drawn to stormy shorelines and lightning-struck reefs, it stores electrical current inside its plump body to defend its colony from coastal predators. Back at camp, it trades Cooling for strong Generating Electricity while retaining Watering, Handiwork, and Transporting. Its Partner Skill, Pengullet Lux Launcher, lets the player fire Pengullet Lux from a rocket launcher as a high-voltage projectile that detonates violently and incapacitates it on impact.

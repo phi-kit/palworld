@@ -1,0 +1,3 @@
+# #002 Cattiva
+
+Cattiva is a bipedal, pink-furred Neutral-type feline Pal with a cream belly, pointed ears, and a comically swaggering stance that masks its deeply cowardly nature. Although it struts around boldly and throws frantic flurries of punches when cornered, it immediately bolts at the sight of stronger Pals and is famously looked down upon by tougher species. Around a base, Cattiva is a versatile early laborer capable of Handiwork, Gathering, Mining, and Transporting. Its Partner Skill, Cat Helper, pitches in to carry supplies and increases the player's maximum carrying capacity while exploring.

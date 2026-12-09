@@ -1,0 +1,3 @@
+# #103 Chillet
+
+Chillet is a charming Ice and Dragon-type weasel-like dragon whose elongated, sky-blue body is banded with frosty markings and crowned by soft, swept-back crests. Playful and surprisingly affectionate, it curls its supple torso into a wheel to roll rapidly across meadows and snowfields at breakneck speed. Despite its whimsical appearance, the draconic frost it exhales can flash-freeze foes before they realize they are in danger. Its Wriggling Weasel Partner Skill lets trainers ride it while imbuing their attacks with Dragon damage, and at base it lends a helpful paw with Gathering and Cooling.

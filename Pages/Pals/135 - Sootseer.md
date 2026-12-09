@@ -1,0 +1,3 @@
+# #135 Sootseer
+
+Sootseer is an eerie Dark and Fire-type spectral Pal resembling a hunched, lantern-bearing phantom wreathed in smoldering ash and flickering ghostly flames. Wandering twilight ruins and scorched battlefields, it gathers lingering embers and lost souls within its glowing brazier, illuminating the gloom with an unsettling aura. Though macabre in appearance, it is methodical and industrious when given a clear purpose. Its Grave Robber Partner Skill unearths Bones when it is assigned to a Ranch and helps locate buried treasures, while at base it performs tireless nocturnal Kindling, Handiwork, Gathering, and Mining.

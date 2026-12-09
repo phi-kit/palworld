@@ -1,0 +1,3 @@
+# #112B Blazehowl Noct
+
+Blazehowl Noct is a sinister Fire and Dark-type variant of Blazehowl whose roaring mane burns with ghostly crimson-violet flames over a pitch-black pelt. Stalking volcanic wastelands under the cover of darkness, it ambushes unsuspecting prey with blistering claws infused with cursed embers. Unlike its diurnal cousin, it thrives through the dead of night and refuses to yield territory to even the fiercest apex predators. Its Darkflame Lion Partner Skill lets riders mount it while increasing item drops from defeated Neutral Pals, and at base it works tirelessly through the night at Kindling and Lumbering.

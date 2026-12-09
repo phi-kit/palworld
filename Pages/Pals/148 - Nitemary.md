@@ -1,0 +1,3 @@
+# #148 Nitemary
+
+Nitemary is a hauntingly cute Dark-type spectral rabbit Pal wrapped in wispy midnight ribbons and carrying a mischievous, dream-weaving gaze that flickers in the dark. Drifting through foggy forests and abandoned ruins, it feeds on restless nightmares and playfully teases lost travelers with flickering illusions. Beneath its whimsical, doll-like exterior lies formidable dark energy capable of overwhelming careless foes. Its Soul Collector Partner Skill increases the number of Pal Souls dropped by defeated enemies while fighting together, and at base it performs tireless nocturnal Handiwork and Transporting.

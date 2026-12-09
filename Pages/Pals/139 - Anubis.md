@@ -1,0 +1,3 @@
+# #139 Anubis
+
+Anubis is a regal Ground-type jackal-headed guardian clad in sleek onyx fur and gleaming golden ornaments reminiscent of ancient desert royalty. Once revered as a sacred symbol of nobility and feared as an arbiter of death, it moves with blinding martial agility, sidestepping attacks before delivering seismic palm strikes. Its serene, calculating gaze misses nothing on the battlefield or inside a bustling workshop. Its Guardian of the Desert Partner Skill imbues the player's attacks with Ground damage while letting Anubis dodge effortlessly in combat, and at base it is legendary for rapid Handiwork, Mining, and Transporting.

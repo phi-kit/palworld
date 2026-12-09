@@ -1,0 +1,3 @@
+# #143 Nyafia
+
+Nyafia is a sharp-dressed Dark-type feline Pal styled like a suave nocturnal syndicate boss, complete with a sleek shadowy coat, jaunty silhouette, and cunning golden eyes. Operating with cool confidence through moonlit groves and coastal backstreets, it outsmarts rivals using swift acrobatics and well-timed explosive ambushes. Though aloof and calculating toward strangers, it shows fierce loyalty to a trainer who treats it as an equal partner in crime. Its Shotgun Partner Skill equips it with a rapid-fire shotgun to blast enemies on command, while at base it handles nocturnal Handiwork, Gathering, Transporting, and Lumbering.

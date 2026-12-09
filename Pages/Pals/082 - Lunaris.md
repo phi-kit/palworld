@@ -1,0 +1,3 @@
+# #082 Lunaris
+
+Lunaris is a graceful, extraterrestrial Neutral-type Pal with a slender alabaster body, luminous lavender eyes, and a floating crescent-shaped halo orbiting behind its head. Communicating through telekinetic ripples rather than words, it glides silently above the ground and manipulates objects with effortless mental precision. Its Antigravity Partner Skill passively lightens the player's load, increasing maximum carrying weight while Lunaris travels in the party. At a base, Lunaris is a prized master craftsman specializing in high-speed Handiwork alongside Gathering and Transporting.

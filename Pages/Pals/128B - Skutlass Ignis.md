@@ -1,0 +1,3 @@
+# #128B Skutlass Ignis
+
+Skutlass Ignis is a scorching Water and Fire-type subspecies of Skutlass whose sleek scales shimmer with superheated steam and ember-rimmed fins. Adapted to hydrothermal vents and boiling coastal shallows, it tempers its detachable skeletal blade in volcanic heat until the edge glows like forged steel. Just like its aquatic counterpart, it walks a razor's edge whenever it divides its body in combat, trading extreme peril for blistering cutting power. Its Seared Fish Fillet Partner Skill lets the player wield it as an even deadlier superheated katana, demanding crisp timing to prevent it from collapsing.

@@ -1,0 +1,3 @@
+# #137 Blazamut
+
+Blazamut is a cataclysmic Fire-type demonic titan whose obsidian-plated torso burns with molten cracks and a towering mane of roaring volcanic fire. Born in the deepest craters of Palpagos, its heavy footsteps shake the earth as it channels scorching magma through colossal gauntleted fists. Revered and feared as a living incarnation of volcanic wrath, it challenges any intruder bold enough to enter its subterranean lair. Its Magma Kaiser Partner Skill lets trainers ride it while greatly boosting Fire attacks, and at base it is a premier powerhouse for both Kindling and Mining.

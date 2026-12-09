@@ -1,0 +1,3 @@
+# #140 Sekhmet
+
+Sekhmet is a fierce, aristocratic Ground-type lioness-headed Pal adorned in burnished gold regalia and sandy-crimson vestments that radiate imperial authority. Once feared across arid realms as a ruthless symbol of death until Anubis claimed that mantle, it was later charmed with fine wine by wealthy elites and reborn as an icon of high nobility. Proud, razor-sharp, and commanding, it oversees both battlefields and grand workshops with exacting standards. Its Desert Empress Partner Skill boosts Anubis's work speed at base and dramatically amplifies Sekhmet's own efficiency at Workbenches and Workshops alongside premier Handiwork and Mining.

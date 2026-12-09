@@ -1,0 +1,3 @@
+# #113B Warsect Terra
+
+Warsect Terra is a stalwart Ground-type subspecies of Warsect clad in earthen golden-ochre plating forged from years of burrowing through arid canyons and rocky steppes. Trading its forest camouflage for desert resilience, it charges through sandstorms with a massive horned carapace capable of cracking solid cliff faces. Its stubborn endurance makes it a living fortress on the battlefield, absorbing seismic shocks that would topple lesser Pals. Its Hard Armor Partner Skill fortifies the player's Defense while adding Ground damage to their attacks, and at base it is a tireless specialist in Mining, Lumbering, Handiwork, and Transporting.

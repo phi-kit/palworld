@@ -1,0 +1,3 @@
+# #149B Smokie Cryst
+
+Smokie Cryst is a frosty Ice and Dark-type subspecies of Smokie wrapped in shimmering clouds of freezing mist and pale snow-dusted fur that glisten under moonlit skies. Bounding happily across frozen valleys and subterranean ice caves, it exhales tiny puffs of crystalline vapor whenever it picks up an intriguing scent. Its chilling presence turns even warm rooms brisk, making it a beloved helper around food stores and refrigeration units. Its Cryo Instincts Partner Skill passively raises the Cooling Work Suitability level of every other Pal stationed at the base by one, making it an essential climate-control companion.

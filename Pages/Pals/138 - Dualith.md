@@ -1,0 +1,3 @@
+# #138 Dualith
+
+Dualith is an enigmatic Ground and Grass-type armored construct inhabited by two distinct consciousnesses sharing a single moss-draped stone vessel. When its twin minds harmonize, it marches with disciplined precision through overgrown ruins, but whenever their wills clash, the towering armor wanders unpredictably until they reconcile. Powered by ancient earthen resonance, it channels concentrated botanical energy through its massive right gauntlet. Its Forest Laser Partner Skill allows trainers to ride it and fire devastating Grass lasers directly from its right hand, while at base it assists with heavy-duty Mining and Planting.

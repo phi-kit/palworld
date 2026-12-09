@@ -1,0 +1,3 @@
+# #001 Lamball
+
+Lamball is a round, irresistibly fluffy Neutral-type sheep Pal covered in thick cream-colored wool with small curved horns, drooping ears, and a perpetually timid expression. Sitting near the bottom of the food chain, it frequently tumbles down grassy hillsides when startled and often ends up dizzy and vulnerable to predators. Despite its fragile nature, it serves as an indispensable early-game helper that handles Handiwork, Transporting, and Ranch Farming to produce steady supplies of Wool. Its signature Partner Skill, Fluffy Shield, lets it brace in front of its trainer as a living woollen barrier while keeping Ranch operations stocked.

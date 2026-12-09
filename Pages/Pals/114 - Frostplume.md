@@ -1,0 +1,3 @@
+# #114 Frostplume
+
+Frostplume is an aristocratic Ice-type avian Pal resembling an ornate crystalline peacock whose trailing tail feathers shimmer with frost-etched eyespots. Steeped in Palpagos folklore tied to the island's ancient 24-part division of time, it carries itself with regal poise across snowbound sanctuaries. When threatened, it fans its shimmering plumage to unleash chilling gusts that sap warmth and slow incoming foes. Its Peacock Pounce Partner Skill radiates a crisp icy aura while in the party that sharpens the player's focus and significantly boosts weapon reload speed, while at base it contributes gracefully to Cooling and Gathering.

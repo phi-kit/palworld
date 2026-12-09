@@ -1,0 +1,3 @@
+# #106 Palumba
+
+Palumba is a flamboyant Grass-type avian Pal resembling a tropical ostrich adorned with layered palm-frond plumage and vibrant, carnival-like tail feathers. Bursting with rhythmic energy, it struts and dances across sun-drenched savannas and coastal jungles, kicking up showers of razor-sharp leaves with moves like Reflect Leaf. Its long, muscular legs allow it to outpace most predators across open grasslands without breaking its jaunty stride. Its Samba Step Partner Skill turns it into an exhilarating mount whose movement speed surges dramatically when racing across grass, while at base it assists energetically with Planting and Gathering.

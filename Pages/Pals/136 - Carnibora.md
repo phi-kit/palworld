@@ -1,0 +1,3 @@
+# #136 Carnibora
+
+Carnibora is a ravenous Grass-type botanical predator shaped like a towering Venus flytrap with both a gaping maw atop its head and a second mouth on its face. Because it devours anything within reach indiscriminately, its upper mouth constantly breaks out in painful ulcers, forcing it to switch to its lower mouth—which promptly suffers the exact same fate. Thriving in dense, humid jungles, it snaps up careless trespassers with elastic vines and whipping tendrils. Its Entangling Tongue Partner Skill unleashes a damaging Grass whirlwind whenever the player performs a dodge roll, and at base it is an elite specialist in high-level Planting.

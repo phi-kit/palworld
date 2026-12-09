@@ -1,0 +1,3 @@
+# #111 Kitsun
+
+Kitsun is a mystical Fire-type vulpine Pal cloaked in flowing azure-and-ivory flames that billow like spectral tails as it glides across snowy mountain passes. Despite its fiery typing, it is deeply sensitive and shy, often vanishing behind curtains of dancing embers when approached by strangers. Once it forms a bond of trust, however, it becomes an extraordinarily loyal guardian that shields its companion from harsh environments. Its Clear Mind Partner Skill renders the rider completely immune to both extreme cold and searing heat while mounted, and at base it provides swift, focused Kindling.

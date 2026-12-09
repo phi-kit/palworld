@@ -1,0 +1,3 @@
+# #129 Reptyro
+
+Reptyro is a heavy-set Fire and Ground-type reptilian Pal whose craggy volcanic hide is split by glowing fissures of molten rock along its spine and tail. Feeding directly on raw ore and superheated stones, it generates furnace-like temperatures inside its belly that radiate from its jaws as rivers of magma. Slow and deliberate in its march across volcanic plateaus, it is nearly impossible to budge once it plants its massive claws. Its Ore-Loving Beast Partner Skill lets riders mount it while dramatically boosting Mining efficiency against ore nodes, and at base it excels at both Kindling and Mining.

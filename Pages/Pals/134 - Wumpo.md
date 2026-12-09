@@ -1,0 +1,3 @@
+# #134 Wumpo
+
+Wumpo is a massive, shaggy Ice-type yeti Pal buried beneath an extraordinarily thick coat of snow-white fur that hides its true muscular frame. Researchers once attempted to shave one to study its anatomy, only to find nothing but endless layers of dense wooly hair beneath. Gentle and helpful by nature, it lumbers through blizzards carrying heavy loads effortlessly in its broad arms. Its Guardian of the Snowy Mountain Partner Skill lets riders mount it while substantially increasing their maximum carrying capacity, and at base it is a workhorse for Cooling, Handiwork, Lumbering, and Transporting.

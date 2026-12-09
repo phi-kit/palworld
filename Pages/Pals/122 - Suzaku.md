@@ -1,0 +1,3 @@
+# #122 Suzaku
+
+Suzaku is a resplendent Fire-type vermilion bird whose expansive crimson wings and streaming tail plumes blaze like a living sunset across desert skies. Once revered as a harbinger of spring, it is equally feared during dry seasons because the heat radiating from its flight can ignite parched plains below. Soaring effortlessly on thermal updrafts, it surveys vast stretches of arid wasteland with piercing, ember-bright eyes. Its Wings of Flame Partner Skill enables smooth aerial riding while boosting the power of Fire attacks, and at base it provides dependable, high-capacity Kindling.

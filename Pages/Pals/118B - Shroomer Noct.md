@@ -1,0 +1,3 @@
+# #118B Shroomer Noct
+
+Shroomer Noct is a bioluminescent Grass and Dark-type subspecies of Shroomer whose twilight-indigo cap glows with eerie phosphorescent patterns under the stars. Inhabiting shadowed hollows and nocturnal marshes, it drifts silently through the dark, dispersing velvety spores that calm frayed nerves even during the longest night shifts. Its shadowy nature allows it to remain active around the clock without succumbing to fatigue. Through its Swaying Spore Partner Skill, it serves as a mount and a premier base-morale guardian that reduces Sanity loss for all base Pals while tending Planting, Gathering, and Lumbering day and night.

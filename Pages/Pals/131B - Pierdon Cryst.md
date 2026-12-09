@@ -1,0 +1,3 @@
+# #131B Pierdon Cryst
+
+Pierdon Cryst is a crystalline Ice-type subspecies of Pierdon whose chiseled exterior is formed from razor-sharp glacial shards rather than raw bedrock. Found patrolling frostbound caverns and shifting glaciers, it polishes its translucent facets against frozen walls until they gleam like cut diamonds. Its frigid density makes it a natural bulwark against draconic predators that roam the alpine peaks. Its Power Crystal Partner Skill significantly reduces Dragon damage taken by the player and all party Pals, while at base it pairs sturdy Mining utility with reliable Cooling.

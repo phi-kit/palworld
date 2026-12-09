@@ -1,0 +1,3 @@
+# #010 Herbil
+
+Herbil is a tiny, endearing Grass and Neutral dual-element rodent Pal resembling a leafy gerbil with soft cream fur, bright eyes, and fresh green sprouts crowning its head and tail. Known for its soothing botanical aroma, it darts cautiously through lush meadows and instinctively tends to injured wildlife with revitalizing herbs. Around a base, it lends a nimble paw to Planting, Gathering, and Transporting crops. Its signature Partner Skill, Herbil Pulse, acts as a lifesaving safeguard in combat by automatically reviving an incapacitated player and restoring a generous portion of their Max Health.

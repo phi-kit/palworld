@@ -1,0 +1,3 @@
+# #045 Jelliette
+
+Jelliette is a graceful, translucent Water-type jellyfish Pal resembling a delicate aquatic maiden with a ruffled cerulean bell and trailing, gossamer tentacles. Drifting serenely along sunlit reefs and coastal coves, it shares a close bond with Jellroy and dances through the currents in synchronized pairs. At a base, it contributes reliably to Watering, Handiwork, and Transporting, and works dramatically faster at Watering whenever Jellroy is stationed nearby. Its Partner Skill, Jelliette Drop, significantly increases the items obtained from fishing while it accompanies the player.

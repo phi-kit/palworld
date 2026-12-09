@@ -1,0 +1,3 @@
+# #138B Dualith Noct
+
+Dualith Noct is a shadowy Ground and Dark-type subspecies of Dualith whose weathered stone armor is etched with glowing amethyst runes and enveloped in nocturnal mist. Like its verdant counterpart, it houses two separate minds locked in an eternal debate, causing its obsidian frame to drift eerily through moonlit ruins whenever they disagree. Free from the need for daylight or rest, it patrols dark sanctuaries with relentless vigilance. Its Corruption Laser Partner Skill lets mounted riders unleash a searing Dark laser from its right hand, while at base it works through the night at Mining and Transporting.

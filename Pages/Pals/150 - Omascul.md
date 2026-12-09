@@ -1,0 +1,3 @@
+# #150 Omascul
+
+Omascul is an unsettling Dark-type humanoid Pal concealed behind a stark, expressive theatrical mask and draped in billowing shadow-woven robes that float just above the ground. Obsessed with witnessing the triumphs and follies of mortals, it stalks ancient ruins and twilight clearings, siphoning vitality from weakened foes with its signature Soul Drain skill. Its eerie silence and shifting posture make it difficult to tell whether it is applauding a trainer or waiting for their downfall. Its Curious Spectator Partner Skill boosts the experience gained by the player and party Pals while in the team, and at base it handles nocturnal Gathering.

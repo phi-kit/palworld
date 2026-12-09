@@ -1,0 +1,3 @@
+# #121B Jormuntide Ignis
+
+Jormuntide Ignis is a fearsome Dragon and Fire-type subspecies of Jormuntide forged in magma chambers, boasting charcoal-black scales laced with blazing crimson ridges. Folklore describes it as an incandescent calamity born from volcanic fury, capable of turning entire valleys into seas of fire as it coils through the air. Fierce and commanding, it dominates molten sanctuaries where few other Pals can endure the scorching air. Its Stormbringer Lava Dragon Partner Skill allows trainers to ride it while amplifying Fire attacks, and at base it is a legendary powerhouse of top-tier Kindling.

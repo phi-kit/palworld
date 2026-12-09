@@ -1,0 +1,3 @@
+# #127 Yakumo
+
+Yakumo is a noble Neutral-type canine Pal with a fluffy, cloud-like mane, sweeping tail, and wise, soulful eyes that evoke an ancient shrine guardian. Deeply empathetic to human emotions, it forms intuitive bonds with trainers and seems able to sense the inner spirit of every wild Pal it encounters. Swift and composed across highland trails, it carries itself with quiet dignity rather than boastful aggression. Its Mirage Partner Skill lets trainers ride it while giving newly captured Pals a chance to inherit Yakumo's own Passive Skills, making it one of the most prized companions for breeding and scouting.

@@ -1,0 +1,3 @@
+# #041B Azurobe Cryst
+
+Azurobe Cryst is an elegant Ice and Dragon dual-element subspecies of Azurobe adorned with crystalline frost-blue scales, translucent icy fins, and a regal glacial crest. Gliding gracefully over frozen lakes and frigid seas, it leaves trails of glittering rime in its wake and fiercely guards pristine arctic waters. Back at camp, it swaps Watering for top-tier Cooling, making it one of the finest Pals for preserving food and running ice crushers. Its Partner Skill, Icewing Dance, allows the player to ride it over water while converting the player's attacks to Ice and boosting Attack power.

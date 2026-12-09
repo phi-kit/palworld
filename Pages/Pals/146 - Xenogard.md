@@ -1,0 +1,3 @@
+# #146 Xenogard
+
+Xenogard is a towering, otherworldly Dragon-type celestial beast clad in starlight-plated exo-armor and glowing cosmic vents that descend alongside rare meteor showers. Commanding gravitational and astral energy far beyond native wildlife, it guards meteor impact craters with devastating beam volleys and sweeping tail slams. Despite its alien origin, it respects strength and can be bonded as a magnificent airborne vanguard. Its Meteorite Dragon Partner Skill allows trainers to fly upon its armored back while boosting damage to meteorites and increasing Pure Quartz and Meteorite Fragment yields.

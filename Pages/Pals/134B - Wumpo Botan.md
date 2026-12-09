@@ -1,0 +1,3 @@
+# #134B Wumpo Botan
+
+Wumpo Botan is a towering Grass-type subspecies of Wumpo draped in a lush, mossy mantle of vines, leaves, and woodland blooms instead of wintry fur. Roaming ancient temperate forests, it looks like a walking thicket until it rises to its full height to gather timber or protect smaller forest dwellers. Despite its intimidating stature, it shares its snowy cousin's warm, cooperative temperament. Its Guardian of the Grassy Fields Partner Skill increases the player's carrying capacity while mounted, and at base it excels at Planting, Handiwork, Lumbering, and heavy-duty Transporting.

@@ -1,0 +1,3 @@
+# #103B Chillet Ignis
+
+Chillet Ignis is a vibrant Fire and Dragon-type variant of Chillet wrapped in warm crimson and peach fur that radiates a gentle, comforting heat. In stark contrast to its icy counterpart, it thrives in temperate woodlands and volcanic foothills where it curls into blazing wheels to dart across the terrain. Its sunny disposition makes it a favorite companion among travelers who appreciate both its cuddly nature and its fiery ferocity in battle. Its Wriggling Weasel Partner Skill allows riders to imbue their attacks with Fire damage while mounted, and at base it shines as an enthusiastic specialist in Kindling and Gathering.

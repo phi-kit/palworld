@@ -1,0 +1,3 @@
+# #133 Snugloo
+
+Snugloo is a cozy, dome-shaped Ice-type Pal resembling a living snow-packed igloo draped in frosty fur that conceals its elusive face beneath a shadowy hood. Local proverbs speak of looking into a Snugloo's eyes as a metaphor for seeking hidden truth, though no researcher has ever confirmed whether it actually possesses eyes at all. Quiet and unassuming in snowbanks, it blends seamlessly into wintry landscapes to avoid drawing attention from roaming predators. Its Invisible Eye Partner Skill reduces the chance of the player being detected by enemies while in the party, and at base it lends a calm, steady chill to Cooling.

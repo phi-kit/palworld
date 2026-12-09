@@ -1,0 +1,3 @@
+# #121 Jormuntide
+
+Jormuntide is a colossal Dragon and Water-type sea serpent whose undulating, sapphire-scaled body stretches like a living tidal wave across lakes and coastal seas. Ancient legends claim it was once a wise sage cast into the abyss, reborn as a sovereign of storms capable of summoning torrential whirlpools with a single coil. Its imposing fin crests and booming roar command absolute respect from every aquatic creature in its domain. Its Stormbringer Sea Dragon Partner Skill lets riders skim across water without draining Stamina, and at base it is the gold standard for high-level Watering.

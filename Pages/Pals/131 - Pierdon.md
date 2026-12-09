@@ -1,0 +1,3 @@
+# #131 Pierdon
+
+Pierdon is a rugged Ground-type boulder-armored Pal whose faceted stone hide is deliberately sculpted by slamming its own body against even harder cliffs. Fiercely particular about its jagged silhouette, an individual left with an awkward dent grows notoriously irritable and is best given a wide berth. Lumbering across rocky gorges and subterranean caves, it uses its dense mineral mass to pulverize obstacles and bury foes in mud. Its Power Stone Partner Skill amplifies the damage dealt by both the player and party Pals against enemies afflicted with the Muddy status, while at base it handles heavy Mining.

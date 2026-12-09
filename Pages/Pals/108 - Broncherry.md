@@ -1,0 +1,3 @@
+# #108 Broncherry
+
+Broncherry is a towering Grass-type sauropod Pal draped in blossoming foliage and sweet-smelling fruit that perfume the forests it wanders. Gentle yet fiercely protective of its young, it sweeps away threats with heavy swings of its leafy neck and tail while grazing peacefully from the highest treetops. Its rich scent changes subtly with the seasons, attracting smaller woodland Pals that shelter beneath its sprawling silhouette. Its Overaffectionate Partner Skill lets trainers ride it while greatly increasing their maximum carrying capacity, and at base it is a reliable mainstay for large-scale Planting.

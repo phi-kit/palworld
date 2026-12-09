@@ -1,0 +1,3 @@
+# #120 Gildra
+
+Gildra is a striking Dark and Ground-type Pal swathed in gleaming, golden bandage-like organs that coil elastically around its shadowy frame like an ancient relic come to life. Those lustrous wrappings are remarkably flexible in battle, allowing it to lash out and bind foes, yet they risk tearing in arid climates unless carefully kept hydrated. Lurking within sun-baked ruins and buried vaults, it guards forgotten treasures with relentless determination. Its Resurrection Partner Skill grants it astonishing staying power in combat by letting it revive immediately upon being incapacitated at the cost of its Hunger dropping to zero.

@@ -1,0 +1,3 @@
+# #137B Blazamut Ryu
+
+Blazamut Ryu is a legendary Dragon and Fire-type variant of Blazamut infused with ancient draconic energy, sporting gleaming metallic-crimson armor, horned crests, and incandescent wing-like flames. Awoken from sealed raids of immense destructive power, it commands searing draconic meteors and plasma-hot beams that can level fortresses in moments. Its aura of primordial fury overwhelms lesser Pals before a single blow is struck. Its Magma Kaiser Partner Skill lets riders mount it while empowering Dragon attacks, and at base it brings unmatched mastery of high-tier Kindling and Mining.

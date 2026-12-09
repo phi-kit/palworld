@@ -1,0 +1,3 @@
+# #107 Digtoise
+
+Digtoise is a heavily armored Ground-type tortoise Pal fitted with a jagged, drill-studded carapace designed for boring straight through solid bedrock. Whenever it detects rich mineral seams underground, it tucks its limbs inside its shell and spins like a high-speed rotary saw to pulverize boulders into rubble. Though slow when ambling casually across desert dunes, its spinning charge turns it into an unstoppable subterranean battering ram. Its Drill Crusher Partner Skill unleashes a ferocious Shell Spin that shreds ore deposits in seconds, making it a quintessential Mining specialist at any resource base.

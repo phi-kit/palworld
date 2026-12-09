@@ -1,0 +1,3 @@
+# #022 Daedream
+
+Daedream is an ethereal Dark-type Pal that floats effortlessly through the twilight air with a glowing, nebula-like mane of violet mist and hauntingly serene eyes. It lures unsuspecting prey into a deep slumber filled with blissful dreams, quietly draining their vitality while they sleep without ever waking them. At a base, its nocturnal nature lets it work tirelessly on Handiwork, Gathering, and Transporting around the clock. Its signature Partner Skill, Dream Chaser, allows Daedream to hover beside the player continuously once its necklace is crafted, firing dark bolts automatically during combat.

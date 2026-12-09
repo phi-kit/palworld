@@ -1,0 +1,3 @@
+# #109 Dumud
+
+Dumud is a plump, perpetually sleepy Ground and Water-type fish-like Pal with a wide, whiskered mouth and a thick coat of slick, mineral-rich mud. So relaxed that its reactions lag well behind external events, it spends its days wallowing lazily in silty riverbeds and muddy flats without a care in the world. Despite its comical sluggishness, its dense body secretes valuable high-quality Pal Oil and absorbs tremendous punishment. Its Soil Improver Partner Skill boosts the Attack power of Ground Pals in the party, and at base it contributes steadily to Mining, Watering, Transporting, and producing High Quality Pal Oil at the Ranch.

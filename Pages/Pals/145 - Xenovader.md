@@ -1,0 +1,3 @@
+# #145 Xenovader
+
+Xenovader is an extraterrestrial Dark-type Pal with a sleek, biomechanical obsidian carapace, glowing magenta visors, and razor-edged blade arms that arrive on Palpagos via falling meteorites. Silent and calculating, it stalks crash sites in coordinated sweeps, slicing through metallic alloys and native wildlife with cold efficiency. Its alien physiology ignores terrestrial sleep cycles, allowing it to patrol relentlessly through the night. Its Meteorite Hunter Partner Skill boosts damage dealt to meteorites and increases ore-mining efficiency while fighting together, and at base it delivers tireless Lumbering and Transporting.

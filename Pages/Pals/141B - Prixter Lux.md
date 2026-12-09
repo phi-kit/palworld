@@ -1,0 +1,3 @@
+# #141B Prixter Lux
+
+Prixter Lux is an electrifying Electric and Ground-type subspecies of Prixter encased in metallic golden-and-cobalt carapace plates that crackle with superconducting arcs. Accelerating across arid canyons in blinding magnetic bursts, it closes distances instantaneously before launching foes skyward with charged pincer uppercuts. Its high-voltage venom and razor-sharp reflexes make it a terrifying rival to desert apex predators. Its Scorpion Longwave Partner Skill converts the player's attacks to Electric damage while granting a potent Attack boost, and at base it brings high-energy Electricity generation alongside Lumbering and Gathering.

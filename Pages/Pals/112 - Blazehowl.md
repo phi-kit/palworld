@@ -1,0 +1,3 @@
+# #112 Blazehowl
+
+Blazehowl is a ferocious Fire-type leonine Pal crowned with a roaring mane of living flames and jagged volcanic armor plates along its muscular shoulders. Though it favors raw meat, its searing body temperature often chars its prey to a crisp before it can even take a bite. Prowling volcanic slopes and ash-choked ridges, it announces its presence with thunderous roars that ignite dry brush for yards around. Its Hellflame Lion Partner Skill lets trainers ride it while causing defeated Grass Pals to drop additional items, and at base it delivers reliable, high-heat Kindling and Lumbering.

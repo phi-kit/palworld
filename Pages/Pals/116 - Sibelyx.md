@@ -1,0 +1,3 @@
+# #116 Sibelyx
+
+Sibelyx is an elegant Ice-type Pal draped in a flowing, moth-like mantle of snow-white fur and pale glacial wings that evoke a winter aristocrat. Sensitive to the slightest shift in temperature, it floats silently across frosty tundras and mountain passes, summoning sudden hailstorms when disturbed. Its refined demeanor and plush coat have long made it a coveted companion for weavers across the islands. Its Silk Maker Partner Skill lets it unleash a freezing Blizzard Spike on command and produce High Quality Cloth when assigned to a Ranch, complemented by Cooling and Medicine Production at base.

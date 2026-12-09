@@ -1,0 +1,3 @@
+# #119 Icelyn
+
+Icelyn is a whimsical Ice-type witch-like Pal sculpted from delicate, shimmering frost and dressed in a wintry, pointed-hat silhouette that radiates a crisp chill. Despite knowing its frozen body melts in the heat, it possesses an irresistible fondness for sunbathing and soaking in steaming outdoor hot springs beneath clear blue skies. This endearing contradiction makes it a memorable sight whenever it tries to sneak near warm springs only to scurry back to the snow in a panic. Its Witch's Icy Veil Partner Skill infuses the player's attacks with Ice damage while granting a substantial Attack boost, and at base it excels at Cooling and Handiwork.

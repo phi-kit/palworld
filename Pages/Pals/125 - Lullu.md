@@ -1,0 +1,3 @@
+# #125 Lullu
+
+Lullu is a delicate Grass-type botanical Pal resembling a miniature woodland spirit crowned with pastel petals and softly glowing floral buds. Drifting lightly across flower-strewn glades, it hums gentle melodies that coax seedlings from the earth and calm restless forest creatures. Despite its dainty stature, it can whip up razor-sharp petal flurries to drive away pests that threaten its beloved gardens. Its Floral Enchantment Partner Skill accelerates the growth speed of crops planted across the base, where it also shines at Planting, Gathering, Handiwork, and Medicine Production.

@@ -1,0 +1,3 @@
+# #149 Smokie
+
+Smokie is an endearing Dark-type puppy-like Pal cloaked in swirling wisps of charcoal smoke, bright ember eyes, and fluffy ash-gray ears that twitch at the scent of buried minerals. Playful and fiercely loyal, it trots eagerly beside explorers through shadowy caverns and volcanic wastes, sniffing out hidden veins with uncanny accuracy. Though small, it can cloak itself in dense fumes to confound larger predators and dart safely out of reach. Its Dig Here! Partner Skill detects nearby Chromite deposits and dramatically increases Chromite yields when mining alongside it, while at base it helps with nocturnal Gathering.

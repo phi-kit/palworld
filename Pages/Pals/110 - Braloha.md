@@ -1,0 +1,3 @@
+# #110 Braloha
+
+Braloha is a sun-kissed Grass and Ground-type sauropod Pal crowned with lush tropical fronds, hibiscus-like blossoms, and sturdy earth-toned scales that evoke an island paradise. Emitting a warm, serene aura wherever it treads, it ambles calmly across coastal groves and fertile plains, turning barren clearings into thriving oases of greenery. Its gentle, easygoing presence puts nearby Pals at ease and fosters an atmosphere of abundant growth. Its Balmy Weather Partner Skill lets trainers ride it while accelerating egg production at the Breeding Farm whenever it is stationed at base, alongside strong Planting and Gathering work.

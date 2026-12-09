@@ -1,0 +1,3 @@
+# #109B Dumud Gild
+
+Dumud Gild is a gleaming Ground and Water-type subspecies of Dumud whose sluggish, mud-slicked body is encrusted with shimmering flakes of natural gold and lustrous silt. Drawn to mineral-heavy river deltas and treasure-strewn shoals, it lounges blissfully while precious ore dust clings to its broad flanks and whiskers. Its laid-back temperament remains unchanged from its common relative, making it look like a living nugget dozing in the sun. Like its counterpart, it strengthens Ground-aligned allies and serves as a prized Ranch and base worker capable of Watering, Mining, and Transporting.

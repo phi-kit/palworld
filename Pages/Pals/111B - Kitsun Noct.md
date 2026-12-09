@@ -1,0 +1,3 @@
+# #111B Kitsun Noct
+
+Kitsun Noct is an enigmatic Dark-type subspecies of Kitsun enveloped in shadowy violet flames and obsidian-tinted fur that blend seamlessly into moonless skies. Moving with eerie grace through nocturnal valleys and mist-shrouded ruins, it watches intruders with glowing eyes before slipping away like smoke. Though aloof and shrouded in gloom, it displays the same fierce devotion as its fiery counterpart once won over. Its Clear Mind Partner Skill protects mounted riders from both freezing cold and scorching heat, while at base it quietly handles nocturnal Kindling and supportive tasks without needing sleep.

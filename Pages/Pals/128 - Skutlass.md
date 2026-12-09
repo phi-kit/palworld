@@ -1,0 +1,3 @@
+# #128 Skutlass
+
+Skutlass is an uncanny Water-type marine Pal shaped like a sleek, blade-finned fish whose internal skeleton can separate from its flesh to form a razor-keen katana. Driven by a bizarre survival instinct, it risks perishing if it remains separated for too long, yet elders are rumored to push that brink intentionally to sharpen their vitality. Darting through coastal reefs like a flash of cold steel, it slices prey cleanly before reassembling in the blink of an eye. Its Fish Fillet Partner Skill transforms it into a devastating katana in the player's hands, though it must revert swiftly—and avoid Iaigiri—to stay conscious.

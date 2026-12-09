@@ -1,0 +1,3 @@
+# #117 Maraith
+
+Maraith is a spectral Dark-type steed shrouded in tattered midnight mist, pale bone-like armor, and eerie glowing markings that flicker like corpse-lights. Drawn to the scent of fading life, it glides soundlessly over moonlit moors and shadowy ruins without leaving hoofprints behind. Though ominous in folklore, it is fiercely protective of a trainer who earns its quiet respect and never falters in the face of dread. Its Messenger of Death Partner Skill allows riders to gallop through the dark while infusing their attacks with Dark damage, and at base it handles nocturnal Gathering and Mining.

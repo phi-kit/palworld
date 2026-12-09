@@ -1,0 +1,3 @@
+# #108B Broncherry Aqua
+
+Broncherry Aqua is a tranquil Grass and Water-type variant of Broncherry whose verdant hide shifts to cool marine hues accented by aquatic blooms and fin-like frills. It frequents lush wetlands, riverbanks, and coastal shallows where it drinks deeply and sprays refreshing torrents across parched groves. Calm and nurturing by temperament, it carries a crisp, rain-kissed aroma rather than the sweet floral scent of its forest cousin. Its Overaffectionate Partner Skill boosts the player's carrying capacity while mounted, and at base it specializes in dependable Watering for sprawling crop fields.

@@ -1,0 +1,3 @@
+# #067 Beegarde
+
+Beegarde is a disciplined Grass-type insectoid Pal with striped golden-and-black armor, translucent buzzing wings, and a spear-like stinger held at the ready. Fiercely loyal to its queen, it patrols woodland meadows in swarms and will even sacrifice itself in an explosive charge to defend the hive. Its Worker Bee Partner Skill allows it to produce valuable Honey when assigned to a Ranch while passively boosting Elizabee's stats when in the party. Around the base, Beegarde is one of the most versatile all-rounders, handling Planting, Handiwork, Lumbering, Medicine Production, Gathering, Transporting, and Farming.

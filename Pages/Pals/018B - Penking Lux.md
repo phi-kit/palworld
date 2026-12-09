@@ -1,0 +1,3 @@
+# #018B Penking Lux
+
+Penking Lux is a commanding Water and Electric dual-element subspecies of Penking crowned with a jagged golden crest and bright storm-charged feathers that hum with voltage. Striding fearlessly into coastal tempests, it calls down crackling arcs of lightning to rally its followers and intimidate encroaching rivals. At a base, it is a powerhouse utility worker combining Watering, Handiwork, Mining, and Transporting with high-level Generating Electricity. Its Partner Skill, Unyielding Storm Commander, passively amplifies Water-type damage dealt by both the player and Pals whenever hitting an enemy's elemental weakness.

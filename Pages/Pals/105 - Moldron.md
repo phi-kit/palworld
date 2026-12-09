@@ -1,0 +1,3 @@
+# #105 Moldron
+
+Moldron is a hulking Fire and Ground-type draconic behemoth whose obsidian-dark hide is etched with glowing channels of freely flowing magma along its spine. In healthy individuals, the molten lava circulates smoothly to fuel immense thermal power, though poor circulation can cause a dangerous clog that culminates in a catastrophic eruption. It stalks active calderas and subterranean vents, unleashing searing beams like Magma Laser to melt through solid rock. With its Magma Overload Partner Skill, it can be ridden as a mount whose Attack scales with every other Fire or Ground Pal in the party, while at base it is an unmatched titan of Kindling and Mining.

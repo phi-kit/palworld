@@ -1,0 +1,3 @@
+# #144 Mimog
+
+Mimog is a mischievous Neutral-type canine Pal that cleverly disguises itself as a gleaming wooden treasure chest to lure greedy explorers across the Palpagos Islands. The moment an unsuspecting traveler attempts to pry it open, it springs onto stubby legs and bolts away at absurdly comical speeds, scattering Dog Coins in its wake. Timid rather than vicious, it relies on pure hustle and clever camouflage to survive in wild territories. Its Unlocking Partner Skill lets it pop open locked treasure chests effortlessly without needing keys, and at base it provides swift, cheerful Gathering.

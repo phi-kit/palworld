@@ -1,0 +1,3 @@
+# #014 Clovee
+
+Clovee is a buoyant Grass and Neutral dual-element Pal resembling a floating puff of white fur with long bunny-like ears, tiny limbs, a slender green tail tipped with a white bulb, and two broad clover leaves atop its head. According to Palpagos folklore, its ancestors once bore three or more leaves and were relentlessly hunted as lucky charms, driving the species to evolve fewer leaves for survival. At a base, it helps with Planting and Gathering while inspiring nearby workers. Its Partner Skill, Happy Clover, raises the Gathering Work Suitability level of all other Base Pals by one.

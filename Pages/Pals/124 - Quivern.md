@@ -1,0 +1,3 @@
+# #124 Quivern
+
+Quivern is an ethereal Dragon-type wyvern wrapped in cloud-soft white feathers and pastel-accented wings that give it the gentle look of a celestial guardian. Sleeping nestled inside its plush plumage is said to bring the sweetest dreams, though its playful habit of hugging too tightly has caught many careless trainers off guard. Gliding gracefully over mountain valleys, it defends its skyward roosts with radiant draconic bursts. Its Sky Dragon's Affection Partner Skill allows comfortable flight while enhancing Dragon attacks, and at base it contributes broadly across Handiwork, Transporting, Gathering, and Mining.
